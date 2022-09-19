@@ -29,3 +29,70 @@ netty:
 #      password: T@l3nt
 #      maxSize: 5
 ```
+
+# DB Migration
+## Liquibase
+### yml 
+```yml
+liquibase:
+  enabled: true
+  datasources:
+    default:
+      change-log: 'classpath:db/liquibase-changelog.xml'
+endpoints:
+  liquibase:
+    enabled: true
+    sensitive: false
+```
+### changelog
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd">
+
+    <include file="changelog/01-create-person.xml"
+             relativeToChangelogFile="true"/>
+
+</databaseChangeLog>
+```
+
+#### db change file
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd">
+
+    <changeSet id="01" author="sdelamo">
+
+        <createTable tableName="person"
+                     remarks="A table to contain persons">
+
+            <column name="id" type="BIGINT" autoIncrement='true'>
+                <constraints nullable="false"
+                             unique="true"
+                             primaryKey="true"
+                             primaryKeyName="personPK"/>
+            </column>
+
+            <column name="version" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+
+            <column name="first_name" type="VARCHAR(55)">
+                <constraints nullable="false"/>
+            </column>
+
+            <column name="last_name" type="VARCHAR(55)">
+                <constraints nullable="false"/>
+            </column>
+
+        </createTable>
+
+    </changeSet>
+
+</databaseChangeLog>
+```
