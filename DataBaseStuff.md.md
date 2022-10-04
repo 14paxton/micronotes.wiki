@@ -10,7 +10,7 @@ datasources:
   default:
     url: jdbc:mysql://localhost:3306/micro_person
     username: root
-    password: T@l3nt
+    password: pw123
     driverClassName: com.mysql.cj.jdbc.Driver
     db-type: mysql
     schema-generate: CREATE_DROP
