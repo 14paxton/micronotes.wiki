@@ -11,3 +11,10 @@ public class Application {
 }
 
 ```
+
+> add to build.gradle
+```groovy
+run {
+    systemProperty('micronaut.environments', 'dev')
+}
+```
