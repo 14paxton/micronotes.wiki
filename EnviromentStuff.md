@@ -18,3 +18,9 @@ run {
     systemProperty('micronaut.environments', 'dev')
 }
 ```
+
+> cli
+
+```bash
+./gradlew -Dmicronaut.environments=dev run
+```
