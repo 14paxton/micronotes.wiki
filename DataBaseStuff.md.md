@@ -1,3 +1,22 @@
+# In Memory
+```yml
+micronaut:
+  application:
+    name: backend
+datasources:
+  default:
+    url: jdbc:h2:mem:devDb;LOCK_TIMEOUT=10000;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: ''
+    driverClassName: org.h2.Driver
+    schema-generate: CREATE_DROP
+    dialect: H2
+netty:
+  default:
+    allocator:
+      max-order: 3
+```
+
 # MYSQL
 ## example yml for connecting locally to mysql db
 ```yml
