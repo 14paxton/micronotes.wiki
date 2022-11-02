@@ -14,4 +14,5 @@ Args = --report-unsupported-elements-at-runtime
 ## [Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/latest/#_micronaut_graalvm_plugin)
 ## [Gradle Plugin Source](https://plugins.gradle.org/plugin/io.micronaut.graalvm)
 ## [Plugin Config](https://graalvm.github.io/native-build-tools/0.9.13/gradle-plugin.html#configuration-options)
-## [reflect-config.json Graal docs](https://github.com/oracle/graal/blob/master/docs/reference-manual/native-image/Reflection.md)
+## [Reflection GraalVM Docs](https://www.graalvm.org/22.2/reference-manual/native-image/metadata/)
+### [reflect-config.json Graal SourceCode](https://github.com/oracle/graal/blob/master/docs/reference-manual/native-image/Reflection.md)
