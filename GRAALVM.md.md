@@ -8,6 +8,10 @@ at
 ```bash
 Args = --report-unsupported-elements-at-runtime
 ```
+# Gradle
+> The Gradle plugin has a new testNativeImage task that builds the GraalVM Native Image and uses the native application as an embedded 
+> server enabling the ability to write native integration tests.
+
 
 # Resources
 ## [Micronaut Docs](https://docs.micronaut.io/latest/guide/index.html#graal)
