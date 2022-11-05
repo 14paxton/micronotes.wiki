@@ -1,3 +1,26 @@
+# Micronaut
+## GraalVM annotation processor
+> gradle import: 
+```groovy
+annotationProcessor("io.micronaut:micronaut-graal")
+```
+
+***This processor generates additional classes that implement the [GraalReflectionConfigurer]***
+***(https://docs.micronaut.io/latest/api/io/micronaut/core/graal/GraalReflectionConfigurer.html) inteface and programmatically register*** ***reflection configuration.***
+
+- For example the following class:
+```java 
+@ReflectiveAccess
+@Serdeable
+public class Integration {
+      ...
+  }
+```
+>> ***If you have more advanced requirements and only wish to include certain fields or methods, use the annotation on any constructor,*** 
+>> ***field or method to include only the specific field, constructor or method.***
+
+
+
 # TidBit
 ## Due to a bug with GraalVM and Java Records it is necessary to include the flag 
 ```
@@ -11,7 +34,6 @@ Args = --report-unsupported-elements-at-runtime
 # Gradle
 > The Gradle plugin has a new testNativeImage task that builds the GraalVM Native Image and uses the native application as an embedded 
 > server enabling the ability to write native integration tests.
-
 
 # Resources
 ## [Micronaut Docs](https://docs.micronaut.io/latest/guide/index.html#graal)
