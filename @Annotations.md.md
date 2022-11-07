@@ -22,9 +22,9 @@ ReflectiveAccess | Descriptive annotation that can be used to declare a field, m
 TypeHint | The type hint annotation is a general annotation that can be used on interfaces to provide additional information about types used at runtime.
 UsedByGeneratedCode | A marker annotation indicating that a method is used by generated code and should not be modified or removed otherwise a binary compatibility problem will be introduced.
 
-
 ---
-## Data
+
+## [Data](https://micronaut-projects.github.io/micronaut-data/latest/guide/) 
 ### [io.micronaut.data.annotation](https://micronaut-projects.github.io/micronaut-data/1.0.x/api/io/micronaut/data/annotation/package-summary.html)
 
 
@@ -53,7 +53,20 @@ Version | Designates a field or method that is used to version an entity.
 Where | There Where annotation allows augmenting the WHERE statement of generated queries with additional criterion.
 
 
+***In the case of using JPA only a subset of annotations are supported including the following:***
 
+- Basic: @Table @Id @Version @Column @Transient @Enumerated
+
+- Embedded definition: @Embedded @EmbeddedId @Embeddable
+
+- Relationship mapping: @OneToMany @OneToOne @ManyToOne @ManyToMany
+
+- Join specification: @JoinTable @JoinColumn
+
+- Type converters: @Convert @Converter and AttributeConverter interface
+
+
+---
 
 ## Lombok
 ### ***Needs to be above micronaut annotations on classpath***
