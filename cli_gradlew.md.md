@@ -4,6 +4,7 @@
 ```bash
 ./gradlew runSingle --debug-jvm -PmainClass=Mai
 ```
+----
 
 ## build.gradle
 ```groovy
