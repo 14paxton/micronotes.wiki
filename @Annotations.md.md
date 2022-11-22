@@ -122,7 +122,10 @@ Size.List | Defines several Size annotations on the same element.
 ---
 
 ## Lombok
-### ***Needs to be above micronaut annotations on classpath***
+### ***Needs to be above micronaut annotations on classpath in gradle***
+```groovy
+  annotationProcessor 'org.projectlombok:lombok:1.18.24'
+```
 
 ### ***For lombok to recognize micronaut annotations and inject into constructor***
 
