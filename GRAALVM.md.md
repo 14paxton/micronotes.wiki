@@ -5,8 +5,8 @@
 annotationProcessor("io.micronaut:micronaut-graal")
 ```
 
-***This processor generates additional classes that implement the [GraalReflectionConfigurer]***
-***(https://docs.micronaut.io/latest/api/io/micronaut/core/graal/GraalReflectionConfigurer.html) inteface and programmatically register*** ***reflection configuration.***
+***This processor generates additional classes that implement the ***
+***[GraalReflectionConfigurer](https://docs.micronaut.io/latest/api/io/micronaut/core/graal/GraalReflectionConfigurer.html) inteface and programmatically register*** ***reflection configuration.***
 
 - For example the following class:
 ```java 
@@ -35,6 +35,10 @@ Args = --report-unsupported-elements-at-runtime
 > The Gradle plugin has a new testNativeImage task that builds the GraalVM Native Image and uses the native application as an embedded 
 > server enabling the ability to write native integration tests.
 
+# Plugins
+- [Java Assist](https://mvnrepository.com/artifact/org.javassist/javassist)
+- [GraalVM Hibernate](https://mvnrepository.com/artifact/org.hibernate/hibernate-graalvm/6.1.5.Final)
+
 # Resources
 
 - [Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/latest/#_micronaut_graalvm_plugin)
@@ -43,4 +47,5 @@ Args = --report-unsupported-elements-at-runtime
 - [Gradle Plugin for Micronaut : io.micronaut.graalvm](https://plugins.gradle.org/plugin/io.micronaut.graalvm)
 - [GraalVM Docs : Reflection](https://www.graalvm.org/22.2/reference-manual/native-image/metadata/)
 - [reflect-config.json Graal SourceCode](https://github.com/oracle/graal/blob/master/docs/reference-manual/native-image/Reflection.md)
+- [Micronaut graalvm Tests Source Code](https://github.com/micronaut-graal-tests/micronaut-liquibase-graal/tree/2.3.x_h2)
 
