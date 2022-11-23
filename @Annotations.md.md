@@ -1,4 +1,13 @@
 # Annotations
+## Quick Snippets
+### Generate UUID identity
+```java
+ @Id
+    @Column(columnDefinition = "BINARY(16)")
+    @GeneratedValue(generator = "system-uuid", strategy = GenerationType.IDENTITY)
+    @GenericGenerator(name = "system-uuid", strategy = "org.hibernate.id.UUIDGenerator")
+```
+
 ## Core
 ### [io.micronaut.core.annotation](https://docs.micronaut.io/3.4.2/api/index.html?io/micronaut/core/annotation/package-summary.html)
 
