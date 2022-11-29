@@ -71,3 +71,6 @@ jackson:
     READ_DATE_TIMESTAMPS_AS_NANOSECONDS: false
   serialization-inclusion: non_null
 ``` 
+
+### [jackson feature docs](https://github.com/FasterXML/jackson-databind/wiki/JacksonFeatures)
+#### [micronaut jackson config docs](https://docs.micronaut.io/latest/guide/#_jackson_configuration)
