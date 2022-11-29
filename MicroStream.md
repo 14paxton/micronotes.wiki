@@ -9,10 +9,11 @@
 
 ## Tid-Bits
 ### [Copy Object](https://docs.microstream.one/manual/storage/storing-data/deep-copy.html)
+
 ```java
  ObjectCopier objectCopier = ObjectCopier.New();
 
-    Customer customer = root.getCustomer(id);
+ Customer customer = root.getCustomer(id);
 
-    Customer customerCopy = objectCopier.copy(customer);
+ Customer customerCopy = objectCopier.copy(customer);
 ```
