@@ -45,9 +45,69 @@ netty:
 #      host: localhost
 #      database: micro_person
 #      user: root
-#      password: T@l3nt
+#      password: root
 #      maxSize: 5
 ```
+
+# Hibernate
+
+```yml
+micronaut:
+  server:
+    port: 8082
+  router:
+    versioning:
+      enabled: true
+  application:
+    name: hibernate
+#datasources:
+#  default:
+#    url: jdbc:mysql://localhost:3306/ssi
+#    username: root
+#    password: root
+#    dialect: MYSQL
+#    driverClassName: com.mysql.cj.jdbc.Driver
+#    db-type: mysql
+#    schema-generate: none
+jpa:
+  default:
+    reactive: true
+    compile-time-hibernate-proxies: true
+    entity-scan:
+      packages:
+        - 'com.ssi.integration'
+        - 'com.ssi.result'
+        - 'com.ssi.request'
+        - 'com.ssi.Enums'
+    properties:
+      hibernate:
+        show-sql: true
+        hbm2ddl:
+          auto: update
+        connection:
+          db-type: mysql
+          url: jdbc:mysql://localhost:3306/ssi
+          username: root
+          password: root
+netty:
+  default:
+    allocator:
+      max-order: 3
+```
+
+## Hibernate schema generation
+###    The hibernate.hbm2ddl.auto configuration property is used to customize the Hibernate database schema generation process, and it can take the following values: 
+
+-    none – This option disables the hbm2ddl.auto tool, so Hibernate is not going to take any action for managing the underlying database 
+     schema.
+-    create-only – This option instructs Hibernate to generate the database schema from the entity model.
+-    drop – This option instructs Hibernate to drop the database schema using the entity model as a reference for the DDL DROP statements.
+-    create – This option instructs Hibernate to drop the database schema and recreate it afterward using the entity model as a reference.
+-    create-drop – This option instructs Hibernate to drop the database schema and recreate it afterward using the entity model as a 
+     reference. 
+-    validate – This option instructs Hibernate to validate the underlying database schema against the entity mappings.
+-    update – This option instructs Hibernate to update the database schema by comparing the existing schema with the entity mappings and 
+               generate the appropriate schema migration scripts.
 
 # DB Migration
 ## Liquibase
