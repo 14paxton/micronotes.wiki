@@ -79,5 +79,5 @@ jackson:
 
 ## Examples
 
-[Annotations](https://www.baeldung.com/jackson-advanced-annotations)
-[More Annotations](https://www.baeldung.com/jackson-annotations#bd-3-jsonanysetter)
+- [Annotations](https://www.baeldung.com/jackson-advanced-annotations)
+- [More Annotations](https://www.baeldung.com/jackson-annotations#bd-3-jsonanysetter)
