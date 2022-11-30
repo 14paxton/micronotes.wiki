@@ -17,7 +17,7 @@ netty:
       max-order: 3
 ```
 
-# MYSQL
+# [MYSQL](https://micronaut-projects.github.io/micronaut-sql/latest/guide/index.html)
 ## example yml for connecting locally to mysql db
 ```yml
 micronaut:
@@ -49,7 +49,10 @@ netty:
 #      maxSize: 5
 ```
 
-# Hibernate
+# [Hibernate](https://micronaut-projects.github.io/micronaut-sql/latest/guide/index.html#hibernate)
+
+
+## [Reactive Hibernate](https://micronaut-projects.github.io/micronaut-data/latest/guide/#hibernateReactive)
 
 ```yml
 micronaut:
