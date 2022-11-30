@@ -113,7 +113,7 @@ netty:
                generate the appropriate schema migration scripts.
 
 # DB Migration
-## Liquibase
+## [Liquibase](https://micronaut-projects.github.io/micronaut-liquibase/2.0.0.M1/guide/index.html#endpoint)
 ### yml 
 ```yml
 liquibase:
