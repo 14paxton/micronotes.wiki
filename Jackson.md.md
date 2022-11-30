@@ -72,5 +72,12 @@ jackson:
   serialization-inclusion: non_null
 ``` 
 
+# References
+
 ### [jackson feature docs](https://github.com/FasterXML/jackson-databind/wiki/JacksonFeatures)
 #### [micronaut jackson config docs](https://docs.micronaut.io/latest/guide/#_jackson_configuration)
+
+## Examples
+
+[Annotations](https://www.baeldung.com/jackson-advanced-annotations)
+[More Annotations](https://www.baeldung.com/jackson-annotations#bd-3-jsonanysetter)
