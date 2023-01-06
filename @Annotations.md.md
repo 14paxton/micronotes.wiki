@@ -132,7 +132,29 @@ Size.List | Defines several Size annotations on the same element.
 
 ## Hibernate
 
+<div class="sect4" style="box-sizing: border-box; margin: 0px; padding: 0px; direction: ltr; color: rgba(0, 0, 0, 0.8); font-family: &quot;Noto Serif&quot;, &quot;DejaVu Serif&quot;, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
 
+Annotation | Purpose
+-- | --
+@Entity | Declares an entity class (a class with its own database table an persistent identity)
+@MappedSuperclass | A superclass that declares common persistent fields of its @Entity subclasses
+@Embeddable or @Embedded | Declare an embeddable class (a class without its own persistent identity or database table)
+@Inheritance | Defines how inheritance hierarchies should be mapped to database tables
+@Id | Specifies that a field of an entity holds the persistent identity of the entity, and maps to the primary key of its table
+@IdClass | Specifies a class representing the composite primary key of the entity (for entities with multiple @Id fields)
+@EmbeddedId | Specifies that a field of an entity holds its composite primary key represented as an @Embeddable class
+@GeneratedValue | Specifies that an identifier is a system-generated surrogate key
+@Version | Specifies that a field of an entity holds a version number used for optimistic locking
+@Enumerated | Maps a field holding an enum
+@ManyToOne | Declares a many-to-one association to a second entity
+@OneToOne | Declares a one-to-one association to a second entity
+@OneToMany | Declares a one-to-many association to a second entity
+@Table | Specifies a mapping to a database table
+@SecondaryTable | Specifies a mapping to a second database table
+@Column | Specifies a mapping to a database column
+@JoinColumn | Specifies a mapping to a database foreign key
+
+</div>
 
 Hibernate Type | Database Type | JDBC Type | Type Registry
 -- | -- | -- | --
