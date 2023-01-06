@@ -153,12 +153,7 @@ Annotation | Purpose
 @SecondaryTable | Specifies a mapping to a second database table
 @Column | Specifies a mapping to a database column
 @JoinColumn | Specifies a mapping to a database foreign key
-
-</div>
-
-
 @Cache | Enables second-level caching for an entity
--- | --
 @Formula | Maps field to SQL expression instead of a column
 @CreationTimestamp, @UpdateTimestamp | Automatically assign a timestamp to a field
 @OptimisticLocking | Enables optimistic locking for entities with no @Version field
@@ -179,6 +174,7 @@ Annotation | Purpose
 @Check | Declares a SQL check constraint to be added to DDL
 
 
+</div>
 
 Hibernate Type | Database Type | JDBC Type | Type Registry
 -- | -- | -- | --
