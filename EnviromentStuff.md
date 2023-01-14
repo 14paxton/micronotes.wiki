@@ -32,3 +32,6 @@ run {
 ```bash
 ./gradlew -Dmicronaut.environments=dev run
 ```
+
+> ide 
+<img width="1262" alt="image" src="https://user-images.githubusercontent.com/26972590/212477618-198bc498-6520-44d6-8e20-25b7569e735d.png">
