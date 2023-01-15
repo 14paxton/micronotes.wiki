@@ -1,4 +1,25 @@
 # Micronaut
+## Reflective Access
+
+- add a reflect-config.json so Graal recognizes imported classes that need to be reflective
+```bash
+touch /src/main/resources/META-INF/native-image/com/ssi/reflect-config.json
+```
+[MicroStream Source Reference](https://gist.github.com/14paxton/d51cc2f493b8d8f4271c0cf55f2aefab)
+
+> ex.
+```json
+{
+    "name": "fts.marketing.utils.deserializers.CampaignEmailStatusDeserializer",
+    "allDeclaredConstructors" : true,
+    "allPublicConstructors" : true,
+    "allDeclaredMethods" : true,
+    "allPublicMethods" : true,
+    "allDeclaredClasses" : true,
+    "allPublicClasses" : true
+  }
+```
+
 ## GraalVM annotation processor
 > gradle import: 
 ```groovy
